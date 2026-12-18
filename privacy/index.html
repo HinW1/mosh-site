@@ -1,37 +1,51 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="canonical" href="https://hinw1.github.io/mosh-site/privacy/">
-<title>mosh Privacy Policy</title>
+<meta name="referrer" content="no-referrer">
+<title>mosh Privacy Policy · 私隱政策 · プライバシーポリシー</title>
 <style>
-  :root { color-scheme: light dark; --ink: #111; --soft: #5c5c5c; --page: #f4f4f4; --card: #fff; }
-  @media (prefers-color-scheme: dark) { :root { --ink: #f2f2f2; --soft: #a5a5a5; --page: #101010; --card: #1b1b1b; } }
-  body { margin: 0; background: var(--page); color: var(--ink); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Helvetica Neue", "PingFang HK", sans-serif; }
-  main { max-width: 680px; margin: 0 auto; padding: 48px 22px 96px; }
-  h1 { font-size: 34px; line-height: 1.15; margin: 0 0 6px; font-style: italic; font-weight: 800; }
-  h2 { font-size: 20px; margin: 40px 0 8px; }
-  p, li { margin: 0 0 10px; }
-  ul { padding-left: 20px; margin: 0 0 10px; }
-  .date { color: var(--soft); margin-bottom: 28px; }
-  nav { margin: 0 0 30px; }
-  nav a { color: var(--ink); font-weight: 600; margin-right: 18px; }
-  section { background: var(--card); border-radius: 22px; padding: 26px 24px 18px; margin-bottom: 26px; }
-  a { color: inherit; overflow-wrap: anywhere; }
-  section { scroll-margin-top: 20px; }
-  h2 { line-height: 1.32; }
-  nav a { text-underline-offset: 5px; text-decoration-color: #e3af00; }
-  mark { background: #ffd21f; color: #111; padding: 0 4px; border-radius: 4px; }
+:root{color-scheme:light dark;--ink:#141414;--bg:#fff;--paper:#f4f5f7;--rule:#e8e8e6;--soft:#515151}
+@media(prefers-color-scheme:dark){:root{--ink:#fafafa;--bg:#121212;--paper:#202020;--rule:#363636;--soft:#c3c3c3}}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--bg);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif}
+main{max-width:690px;padding:32px 20px 60px;margin:auto}
+nav,header{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+nav a:first-of-type{margin-left:auto}
+svg{width:56px;height:56px;flex-shrink:0}
+h1{font-size:1.4rem;font-style:italic;font-weight:850;letter-spacing:-.03em;margin:0}
+h2{font-size:clamp(26px,4vw,33px);letter-spacing:-.02em;line-height:1.2;margin:46px 0 12px}
+p{margin:0 0 16px;color:var(--soft)}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.2em;overflow-wrap:anywhere}
+.contact{display:inline-block;color:var(--bg);background:var(--ink);padding:11px 19px;border-radius:30px;font-size:16px;font-weight:600;text-decoration:none}
+div{margin-top:24px;padding:0 18px;border-radius:22px;background:var(--paper)}
+details+details{border-top:1px solid var(--rule)}
+summary{cursor:pointer;font-weight:600;padding:18px 0;line-height:1.4}
+summary::marker{color:var(--soft)}
+section{scroll-margin:150px}
+@media(max-width:430px){nav,header{gap:10px}svg{width:36px;height:36px}nav{font-size:15px}}
+@supports selector(main:has(:target)){
+main:has(section:target) section:not(:target),main:not(:has(section:target)) section:not(:first-of-type){display:none}
+}
+main:has(#zh:target) a[href="#zh"],main:has(#ja:target) a[href="#ja"],main:has(#en:target) a[href="#en"]{font-weight:bold}
+section>a:last-child{display:inline-block;margin-top:24px;font-size:16px}
+footer{margin-top:36px;font-size:15px}
+a:focus-visible,summary:focus-visible{outline:3px solid #467de1;outline-offset:3px}
+header strong{font-weight:850;font-size:22px;font-style:italic}
+.title{font-size:clamp(26px,5vw,38px);font-style:normal;line-height:1.2;margin:48px 0 16px}
+h2{font-size:22px;margin-top:32px}li{margin:10px 0;color:var(--soft)}
 </style>
 </head>
-<body>
-<main>
-<nav><a href="#en">English</a><a href="#zh">繁體中文</a></nav>
-
-<section id="en">
-<h1>mosh Privacy Policy</h1>
-<p class="date">Updated 16 December 2026</p>
+<body><main>
+<nav aria-label="語言 Language"><header><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="35" height="35" viewBox="0 0 200 200">
+  <path d="M26.38, 126.87 C48.25, 117.7, 57.64, 66.26, 70.28, 55.54 C74.29, 52.14, 80.01, 51.63, 84.56, 54.28 C89.1, 56.92, 91.49, 62.15, 90.51, 67.32 C88.53, 77.82, 66.14, 122.08, 66.71, 136.21 C66.91, 141.11, 69.97, 145.44, 74.53, 147.25 C79.09, 149.06, 84.28, 148.02, 87.79, 144.6 C100.32, 132.38, 116.27, 65.14, 126.05, 52.92 C129.62, 48.47, 135.76, 47.02, 140.94, 49.4 C146.12, 51.79, 149.01, 57.39, 147.95, 62.99 C145.97, 73.49, 123.58, 117.76, 124.15, 131.89 C124.28, 135.25, 125.78, 138.42, 128.3, 140.66 C130.81, 142.9, 134.13, 144.02, 137.49, 143.77 C148.38, 142.95, 161.81, 127.5, 169.84, 114.26" transform="translate(1.8 1.6)" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="15.3"/>
+</svg>
+<strong>mosh</strong></header><a href="#zh">繁中</a><a href="#en" lang="en">English</a><a href="#ja" lang="ja">日本語</a></nav>
+<section id="en" lang="en">
+<h1 class="title">mosh Privacy Policy</h1>
+<p class="date">Updated 18 December 2026</p>
 <p>Wong Yu Hin provides mosh, a wardrobe and virtual try-on app. You can organise clothes and record what you wear without uploading photos for AI generation. You do not need a mosh account.</p>
 
 <h2>On your device</h2>
@@ -39,21 +53,21 @@
 
 <h2>When photos leave your device</h2>
 <p>In versions with the “Allow photo uploads” prompt, you decide whether to allow AI image generation. You can decline or close the prompt. If you allow uploads, that choice applies to the image features below until you turn it off in Settings. Selecting clothes alone does not upload them in these versions.</p>
-<p><strong>Earlier test versions</strong> may pre-upload selected model and clothing images after upload permission was granted, before you ask for a new picture. Some earlier photo and Lookbook tools use their own confirmation. To avoid uploads in those versions, turn off “Allow uploads to mosh” and avoid online generation.</p>
+<p><strong>Earlier test versions</strong> may pre-upload selected model and clothing images after upload permission was granted, before you ask for a new picture. Some earlier photo and Story tools use their own confirmation. To avoid uploads in those versions, turn off “Allow uploads to mosh” and avoid online generation.</p>
 <ul>
 <li><strong>Try-on and rooms.</strong> The model image, selected garment images and any room reference needed for the result may be sent.</li>
 <li><strong>Creating a model.</strong> Up to three photos you select, a generated model sheet and a sample image may be used across two generation steps.</li>
 <li><strong>Copying an outfit online.</strong> The reference and your model are used. The app tries to cover detected faces on your device. It may miss faces. Garment photos can also contain people.</li>
-<li><strong>Lookbook.</strong> A saved look or model, a layout and up to six selected clothing images may be used.</li>
+<li><strong>Story.</strong> A saved look or model, a layout and up to six selected clothing images may be used.</li>
 </ul>
 <p>Only use photos you are authorised to share. Obtain permission from people shown. Do not upload photos of children. mosh is for people aged 16 and over.</p>
 
 <h2>Who processes images</h2>
-<p>mosh sends the images needed for generation to an upload destination provided by a third-party AI image generation service. Our relay on Supabase handles the request, including upload authorisation, image links, generation options and access to results. Options may include clothing details, pose, room, layout, date and any scene text you enter. Do not include private details in scene descriptions.</p>
+<p>mosh sends the images needed for generation to an upload destination provided by a third-party AI image generation service (MIA OS AutoVideo). Our relay on Supabase handles the request, including upload authorisation, image links, generation options and access to results. Options may include clothing details, selected body proportions, pose, room, layout, date and any scene text you enter. Do not include private details in scene descriptions.</p>
 <p>The third-party AI service processes the images and instructions to create the requested result. The app retrieves the result and saves it on your device. We have not yet confirmed the provider’s retention periods for uploaded images and generated results. Please contact us about retention or deletion before uploading if this affects your decision.</p>
 
 <h2>Credits, device checks and purchases</h2>
-<p>Even with photo uploads off, mosh may contact our Supabase relay to check credits and purchases. A random device identifier is stored in the Keychain and may survive reinstallation. The relay records usage, balances and job identifiers for billing, preventing abuse and controlling access to results. Where available, Apple App Attest helps validate requests. The relay keeps verification data including a public key and counter.</p>
+<p>Even with photo uploads off, mosh may contact our Supabase relay to check credits and purchases. A random device identifier is stored in the Keychain and may survive reinstallation. The relay records generation requests, status, usage, balances and job identifiers to recover results and handle billing, preventing abuse and controlling access to results. Where available, Apple App Attest helps validate requests. The relay keeps verification data including a public key and counter.</p>
 <p>Apple handles payments. For purchases, the app can send the random identifier to Apple as a transaction token and send Apple’s signed transaction to the relay. Product and transaction IDs, subscription dates, credit and refund records are associated with the identifier to apply purchases, restore subscriptions and prevent duplicate grants. We do not receive your payment card number or Apple Account password.</p>
 <p>Service records are kept separately from local photos for these purposes. There is no confirmed fixed deletion schedule for these records. Deleting the app does not erase them. We do not sell your data, use it for advertising or track you across other companies’ apps or websites.</p>
 
@@ -62,13 +76,14 @@
 
 <h2>Your controls and contact</h2>
 <p>Turn off “Allow photo uploads” in mosh Settings to stop new uploads. A request already sent may still finish. Turning off permission cannot recall data already sent. Remove local items in the app or delete the app to remove its local files.</p>
-<p>For access, retention or deletion requests, email <a href="mailto:moshingnow@gmail.com">moshingnow@gmail.com</a>. To help us locate your records, include the Device ID from Settings if available. Keep your ID private. We will let you know if any records must be retained or a request requires action by a provider.</p>
+<p>For access, retention or deletion requests, email <a href="mailto:moshingnow@gmail.com">moshingnow@gmail.com</a>. To help us locate your records, include the support code from Settings if available. We use it to find the records for this installation. Keep the code private. We will let you know if any records must be retained or a request requires action by a provider.</p>
 <p>We update this page when our handling of data changes. The date above identifies this version.</p>
-</section>
+<p>If you contact support, we use your email address, message and any support code you supply to investigate and reply. Hosting and infrastructure providers may process network data such as IP addresses and request times to serve and secure requests.</p>
+<a href="../support/#en">Support</a></section>
 
 <section id="zh" lang="zh-Hant">
-<h1>mosh 私隱政策</h1>
-<p class="date">更新於 2026 年 12 月 16 日</p>
+<h1 class="title">mosh 私隱政策</h1>
+<p class="date">更新於 2026 年 12 月 18 日</p>
 <p>mosh 由 Wong Yu Hin 提供，是一款衣櫃管理及虛擬試穿 App。你無須建立 mosh 帳戶，即使不允許上載相片供 AI 生成圖片，仍可整理衣櫃和記錄每日穿搭。</p>
 
 <h2>裝置上的資料</h2>
@@ -76,21 +91,21 @@
 
 <h2>何時會傳送相片</h2>
 <p>在設有「允許上載相片」提示的版本，你可以拒絕或關閉提示。同意後，以下圖片生成功能會沿用你的選擇，直至你在「設定」關閉上載。這些版本不會因你選擇衣物便上載相片。</p>
-<p><strong>較早的測試版本</strong>在取得上載許可後，可能在你要求生成前預先上載所選的模特兒及衣物圖片。部分相片及 Lookbook 工具另有確認步驟。如要在這些版本避免上載，請關閉「允許上載至 mosh」，並避免使用網上生成功能。</p>
+<p><strong>較早的測試版本</strong>在取得上載許可後，可能在你要求生成前預先上載所選的模特兒及衣物圖片。部分相片及 Story 工具另有確認步驟。如要在這些版本避免上載，請關閉「允許上載至 mosh」，並避免使用網上生成功能。</p>
 <ul>
 <li><strong>試穿及試身房。</strong>可能傳送模特兒、所選衣物及生成所需的房間參考圖。</li>
 <li><strong>建立模特兒。</strong>兩個生成步驟可使用最多三張你選擇的相片、生成的模特兒參考圖及範例圖片。</li>
 <li><strong>網上複製造型。</strong>會使用參考相及模特兒圖片。App 會嘗試在本機遮蓋偵測到的人臉，但可能漏檢。衣物相片也可能包含人物。</li>
-<li><strong>Lookbook。</strong>可能使用已儲存的造型相或模特兒圖片、範本及最多六件所選衣物的圖片。</li>
+<li><strong>Story。</strong>可能使用已儲存的造型相或模特兒圖片、範本及最多六件所選衣物的圖片。</li>
 </ul>
 <p>請只使用你有權分享的相片，並先取得相中人士同意。請勿上載兒童相片。mosh 供年滿 16 歲的人士使用。</p>
 
 <h2>誰會處理圖片</h2>
-<p>mosh 會將生成所需的相片傳至第三方 AI 圖像生成服務供應商提供的上載位置。我們設於 Supabase 的中轉服務負責上載授權、圖片連結、生成選項和結果存取。選項可包括衣物資料、姿勢、房間、範本、日期及你輸入的場景文字。請勿在場景描述中填寫私人資料。</p>
+<p>mosh 會將生成所需的相片傳至第三方 AI 圖像生成服務（MIA OS AutoVideo）提供的上載位置。我們設於 Supabase 的中轉服務負責上載授權、圖片連結、生成選項和結果存取。選項可包括衣物資料、所選身形比例、姿勢、房間、範本、日期及你輸入的場景文字。請勿在場景描述中填寫私人資料。</p>
 <p>第三方 AI 服務會按圖片及指示生成你要求的結果。App 會取回結果並儲存在裝置上。供應商保存上載圖片及生成結果的期限仍未獲確認。如保存期或刪除安排會影響你的決定，請在上載前聯絡我們。</p>
 
 <h2>點數、裝置驗證及購買</h2>
-<p>即使關閉相片上載，mosh 仍可能聯絡設於 Supabase 的中轉服務查詢點數及購買狀態。裝置上的隨機識別碼儲存在鑰匙圈，重新安裝後仍可能保留。中轉服務記錄用量、餘額及生成任務編號，用作計費、防止濫用和控制結果存取。在支援的裝置上，Apple App Attest 協助驗證請求，中轉服務會保存驗證公鑰及計數等資料。</p>
+<p>即使關閉相片上載，mosh 仍可能聯絡設於 Supabase 的中轉服務查詢點數及購買狀態。裝置上的隨機識別碼儲存在鑰匙圈，重新安裝後仍可能保留。中轉服務記錄生成請求的時間、狀態、用量、餘額及任務編號，用作取回結果、計費、防止濫用和控制結果存取。在支援的裝置上，Apple App Attest 協助驗證請求，中轉服務會保存驗證公鑰及計數等資料。</p>
 <p>購買項目由 Apple 處理。App 可將隨機識別碼交給 Apple 作為交易識別資料，並將 Apple 簽署的交易記錄交給中轉服務。產品及交易編號、訂閱日期、點數與退款記錄會與識別碼關聯，以便入帳、恢復訂閱及防止重複派發點數。我們不會取得你的付款卡號或 Apple 帳戶密碼。</p>
 <p>服務記錄因上述用途而獨立於本機相片保存，尚未有已確認的固定刪除時間表。刪除 App 不會一併清除這些記錄。我們不會出售你的資料、用於廣告，或跨其他公司的 App 和網站追蹤你。</p>
 
@@ -99,9 +114,37 @@
 
 <h2>你的選擇及聯絡方法</h2>
 <p>你可隨時在 mosh「設定」關閉「允許上載相片」，停止新的上載。已送出的請求仍可能完成，撤回許可無法收回已傳送的資料。你可以在 App 內刪除本機項目，或刪除 App 以移除本機檔案。</p>
-<p>如要查閱或刪除資料，或查詢保存期限，請電郵至 <a href="mailto:moshingnow@gmail.com">moshingnow@gmail.com</a>。如可取得，請附上「設定」內的裝置 ID，方便我們查找記錄。請勿公開你的識別碼。如有記錄必須保留或需要供應商跟進，我們會向你說明。</p>
+<p>如要查閱或刪除資料，或查詢保存期限，請電郵至 <a href="mailto:moshingnow@gmail.com">moshingnow@gmail.com</a>。如可取得，請附上「設定」內的支援碼，方便我們查找記錄。請勿公開支援碼。如有記錄必須保留或需要供應商跟進，我們會向你說明。</p>
 <p>資料處理方式改變時，我們會更新本頁。頁首的日期代表此版本的更新時間。</p>
-</section>
-</main>
-</body>
-</html>
+<p>聯絡支援時，我們會使用你提供的電郵地址、訊息和支援碼查找記錄及回覆。網頁和基礎設施供應商可能處理 IP 位址和請求時間等連線資料，以提供和保障服務。</p>
+<a href="../support/#zh">支援</a></section>
+<section id="ja" lang="ja">
+<h1 class="title">mosh プライバシーポリシー</h1>
+<p>2026年12月18日更新</p>
+<p>Wong Yu Hin が提供する mosh は、服の管理とバーチャル試着のためのアプリです。アカウント登録や AI 画像生成のための写真のアップロードをしなくても、服を整理し、着たコーデを記録できます。</p>
+<h2>端末に保存する情報</h2>
+<p>服、モデル、コーデ、欲しいもの、着用記録、予定、参考画像やアイテムの変更履歴を端末に保存します。背景の切り抜きやリマインダーは端末内で処理します。設定によってはシステムのバックアップに含まれます。参考画像に似た服を端末内のクローゼットから探すだけでは、その画像は送信されません。</p>
+<h2>写真が送信されるとき</h2>
+<p>「写真のアップロードを許可」の確認画面は拒否したり閉じたりできます。許可は設定でオフにするまで有効です。現在のバージョンでは服を選ぶだけでアップロードは始まりません。以前のテスト版では、許可後に事前送信する場合があります。送信を避けるには許可をオフにし、オンラインの生成機能を使わないでください。</p>
+<ul>
+<li>試着や部屋の生成ではモデル、選択した服、必要な部屋の画像を送信することがあります。</li>
+<li>モデル作成では、選択した最大3枚の写真、生成したモデル資料、見本画像を2段階の処理に使う場合があります。</li>
+<li>写真のコーデを試着する場合、参考画像とモデルを使います。端末上で検出した顔を隠す処理には見落としの可能性があります。服の写真にも人物が写っている場合があります。</li>
+<li>Story では保存したコーデやモデル、テンプレート、最大6点の服の写真を使用する場合があります。</li>
+</ul>
+<p>mosh は16歳以上の方を対象としています。共有する権利があり、写っている人の許可を得た写真のみお使いください。子どもの写真はアップロードしないでください。</p>
+<h2>画像を処理する事業者</h2>
+<p>生成に必要な画像は第三者の AI 画像生成サービス（MIA OS AutoVideo）が指定する送信先にアップロードされます。Supabase 上の中継サービスがアップロードの承認、画像リンク、生成設定、結果へのアクセスを管理します。設定には服の特徴、選んだ体型の比率、ポーズ、部屋、レイアウト、日付や入力したシーンの説明が含まれる場合があります。説明に個人情報を含めないでください。</p>
+<p>AI サービスは画像と指示を処理し、アプリが結果を取得して端末に保存します。事業者による元画像と生成結果の保存期間は未確認です。保存や削除について不安がある場合は送信前にお問い合わせください。</p>
+<h2>クレジット、端末確認と購入</h2>
+<p>アップロードをオフにしても残高や購入の確認のために中継サービスと通信します。キーチェーンに保存されるランダムな端末識別子は再インストール後も残る場合があります。結果の再取得、課金、不正利用防止とアクセス管理のため、生成日時、状態、利用量、残高と処理番号を記録します。対応端末では Apple の App Attest による検証のため、公開鍵やカウンターを保存します。</p>
+<p>支払いは Apple が処理します。端末識別子を取引トークンとして Apple に送り、署名済みの取引情報を中継サービスに送ることがあります。商品と取引の ID、購読期間、クレジットと返金の記録を識別子と関連付け、購入の反映、復元や重複付与の防止に使います。カード番号や Apple Account のパスワードは受け取りません。</p>
+<p>サービスの記録は端末上の写真と別に保持します。固定の削除時期は未確定で、アプリを削除しても消えません。情報の販売、広告への利用や他社のアプリやウェブサイトを横断する追跡は行いません。</p>
+<h2>任意の機能</h2>
+<p>写真撮影、選択や保存にはカメラや写真の権限を使います。天気を有効にすると Apple の気象サービスに位置情報を使って問い合わせます。通知は端末上のリマインダー用です。商品リンクを読み込むと端末が店舗のサイトに接続して商品情報と画像を取得します。</p>
+<h2>選択とお問い合わせ</h2>
+<p>「設定」で「写真のアップロードを許可」をオフにすると新たな送信を停止できます。送信済みのデータは取り消せず、処理が続く場合があります。端末上のデータはアプリ内で削除できます。アプリを削除すると端末内のアプリのファイルが消えます。</p>
+<p>開示や削除のご依頼、保存期間については <a href="mailto:moshingnow@gmail.com">moshingnow@gmail.com</a> にご連絡ください。可能な場合は「設定」のサポートコードを添えてください。コードは公開しないでください。保存が必要な記録や事業者側の対応が必要な場合はご案内します。</p>
+<p>サポートでは、調査と返信にメールアドレス、内容と任意のサポートコードを使います。ホスティング事業者はサービス提供と安全確保のため IP アドレスや接続時刻などを処理する場合があります。データの取扱いを変更した場合はこのページを更新します。</p>
+<a href="../support/#ja">サポート</a></section>
+</main></body></html>
