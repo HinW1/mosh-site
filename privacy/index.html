@@ -46,7 +46,7 @@ h2{font-size:22px;margin-top:32px}li{margin:10px 0;color:var(--soft)}
 <strong>mosh</strong></header><a href="#zh">繁中</a><a href="#en" lang="en">English</a><a href="#ja" lang="ja">日本語</a></nav>
 <section id="en" lang="en">
 <h1 class="title">mosh Privacy Policy</h1>
-<p class="date">Updated 21 December 2026</p><p class="version">mosh 1.0 · Builds 27–32. Some features may be paused in TestFlight. Builds 27 and 28 may contact a shop to retrieve details and photos when you import a link. From build 29, links are bookmarks only. Original-photo layouts cost 1 credit in build 27 and 2 from build 28.</p>
+<p class="date">Updated 22 December 2026</p><p class="version">mosh 1.0 · Build 27 and later. Build 33 is not available yet. What it changes is under “From build 33”. Some features may be paused in TestFlight. Builds 27 and 28 may contact a shop to retrieve details and photos when you import a link. From build 29, links are bookmarks only. Original-photo layouts cost 1 credit in build 27 and 2 from build 28.</p>
 <p>Wong Yu Hin provides mosh, a wardrobe and virtual try-on app. You can organise clothes and record what you wear without uploading photos for AI generation. You do not need a mosh account.</p>
 
 <h2>On your device</h2>
@@ -67,7 +67,7 @@ h2{font-size:22px;margin-top:32px}li{margin:10px 0;color:var(--soft)}
 
 <p>Confirming a new AI image authorises that request. The preview may include your face. Do not confirm if it contains anyone you do not have permission to share. Sharing an item into mosh may temporarily store the original image or link in a shared app folder until import.</p>
 <h2>Who processes images</h2>
-<p>If you confirm AI generation, mosh will send the selected images to a private processing service using Supabase. The service will check your permission and the credit cost, remove image metadata and send the images and instructions to Google Cloud or Microsoft Azure OpenAI for image generation, depending on the feature. Your instructions may include clothing details, proportions, pose, layout, date and scene text. Please leave personal details out of scene descriptions.</p><p>Google Cloud handles try-on, model, room and Recreate requests. Microsoft Azure OpenAI handles AI Style images. Applying a layout directly to your photo sends no photo to either provider.</p>
+<p>If you confirm AI generation, mosh will send the selected images to a private processing service using Supabase. The service will check your permission and the credit cost, remove image metadata and send the images and instructions to Google Cloud or Microsoft Azure OpenAI for image generation, depending on the feature and app version. Your instructions may include clothing details, proportions, pose, layout, date and scene text. Please leave personal details out of scene descriptions.</p><p>Google Cloud handles try-on, model, room and Recreate requests. AI Style images are handled by Microsoft Azure OpenAI in builds up to 32, and by Google Cloud from build 33. Applying a layout directly to your photo sends no photo to either provider.</p>
 <h2>Safety checks in build 32</h2>
 <p>Your iPhone uses Apple Vision to recognise text and classify images. For original-photo layouts, these checks and the layout stay on your device.</p>
 <p>For online AI generation, our service sends your selected images and any custom scene text to Google Cloud (Vertex AI) for safety checks before generation. It also sends the generated image to Vertex AI for a check before delivery. This includes Style, so both Google and Microsoft process images when Microsoft Azure OpenAI generates a Style image. We do not use a fallback provider. A request or result may be blocked if it fails a check or a check cannot be completed.</p>
@@ -75,7 +75,13 @@ h2{font-size:22px;margin-top:32px}li{margin:10px 0;color:var(--soft)}
 <p>You can send a report even with photo uploads off. The app sends a random report number, the category you choose and the feature or screen you reported from. It uses your installation identifier and signature to verify the request. The report includes no photo, scene text or link to your work.</p>
 <p>We store the report details, the time received, the service environment and a hashed installation identifier to review issues and limit duplicate or excessive requests. We record decisions and dates. If we confirm misuse, we may suspend new image generation for the installation concerned and record the reason and when the restriction starts or ends.</p>
 <p>The 15-minute image access window does not apply to reports or restrictions. These records remain until manually deleted. There is no fixed retention period or automatic deletion schedule. Removing the app does not erase them. Contact us below to request access or deletion.</p>
-<h2>How do providers handle data?</h2><p><a href="https://docs.cloud.google.com/gemini/platform/resources/zero-data-retention">Google Cloud</a> says it does not train or fine-tune models with customer data without permission or instructions. It may log prompts for abuse monitoring. <a href="https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/data-privacy">Microsoft Azure</a> says it does not use inputs or outputs to train generative foundation models without permission or instructions. Flagged content may be retained and reviewed by authorised staff. Azure uses a Global deployment, so processing may take place in another region. The 15-minute access window below applies to mosh. Providers may retain safety records for longer. We have not verified a fixed retention period for each provider.</p>
+<h2>From build 33</h2>
+<p><strong>AI pictures.</strong> Google Cloud checks your photos and scene descriptions, makes every AI picture, Styles included, and checks the result. Microsoft Azure is no longer used.</p>
+<p><strong>Anonymous usage counts.</strong> mosh counts how often the app is opened, the sample is viewed, a first picture is made, a look is saved or shared, the membership page is seen, a purchase is made, and someone returns in their second week. Counts are held on your device, then added to daily totals. Your installation identifier is used to verify each sending and is not kept with the counts. The totals include no photo, clothing or individual time of use. You can turn this off in Settings at any time, which also deletes any counts not yet sent. In the European Economic Area and the United Kingdom it is off unless you turn it on.</p>
+<p><strong>Pictures in reports.</strong> You can choose to attach the picture you are reporting. It is used only for that report and deleted when the report is closed, or within 14 days at the latest.</p>
+<p><strong>Deleting your data.</strong> If your version shows “Delete my data” in Settings, you can use it without contacting us. Our servers stop using your photos and results at once and clear them within minutes. Report pictures, your Apple sign-in and the link between your orders and this phone are removed too. We keep purchase records without your identity, for Apple refunds, and this phone’s random number and free credits, to stop repeat claims.</p>
+<p><strong>Sign in with Apple.</strong> If your version offers it, signing in is optional and only lets top-up credits follow you to a new phone. We do not ask for your name or email. We keep only a one-way hash of Apple’s user number.</p>
+<h2>How do providers handle data?</h2><p><a href="https://docs.cloud.google.com/gemini/platform/resources/zero-data-retention">Google Cloud</a> says it does not train or fine-tune models with customer data without permission or instructions. It may log prompts for abuse monitoring. <a href="https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/data-privacy">Microsoft Azure</a>, used only in builds up to 32, says it does not use inputs or outputs to train generative foundation models without permission or instructions. Flagged content may be retained and reviewed by authorised staff. Azure uses a Global deployment, so processing may take place in another region. The 15-minute access window below applies to mosh. Providers may retain safety records for longer. We have not verified a fixed retention period for each provider.</p>
 <p>Temporary images and results can be retrieved for up to 15 minutes after authorisation. Revoking access prevents further retrieval but cannot recall images already sent. Every five minutes a scheduled task checks for expired or revoked copies in our temporary database. It verifies their removal and records a receipt without image content. Delays are possible. This check does not cover backups or provider systems. Processing may take place outside your country or region.</p>
 
 <h2>Credits, device checks and purchases</h2>
@@ -135,7 +141,7 @@ h2{font-size:22px;margin-top:32px}li{margin:10px 0;color:var(--soft)}
 
 <section id="zh" lang="zh-Hant">
 <h1 class="title">mosh 私隱政策</h1>
-<p class="date">更新於 2026 年 12 月 21 日</p><p class="version">適用於 mosh 1.0（27 至 32）。TestFlight 測試期間部分功能可能暫停。第 27、28 版匯入連結時可能連線至商店讀取商品資料及圖片，第 29 版起連結只作備忘。原相排版在第 27 版每次 1 點，第 28 版起每次 2 點。</p>
+<p class="date">更新於 2026 年 12 月 22 日</p><p class="version">適用於 mosh 1.0 第 27 版及以後。第 33 版尚未推出，相關改變載於「第 33 版起」。TestFlight 測試期間部分功能可能暫停。第 27、28 版匯入連結時可能連線至商店讀取商品資料及圖片，第 29 版起連結只作備忘。原相排版在第 27 版每次 1 點，第 28 版起每次 2 點。</p>
 <p>mosh 由 Wong Yu Hin 提供，是一款衣櫃管理及虛擬試穿 App。你無須建立 mosh 帳戶，即使不允許上載相片供 AI 生成圖片，仍可整理衣櫃和記錄每日穿搭。</p>
 
 <h2>裝置上的資料</h2>
@@ -156,7 +162,7 @@ h2{font-size:22px;margin-top:32px}li{margin:10px 0;color:var(--soft)}
 
 <p>每次生成新圖片前均須確認。預覽可能包含你的臉部，若相中有人未同意分享，請取消。透過分享功能匯入時，原相或連結可能暫存於 App 共用資料夾，等候匯入。</p>
 <h2>誰會處理圖片</h2>
-<p>確認使用 AI 生成後，mosh 會把所選相片傳至使用 Supabase 的私有處理服務。服務會核對上載許可及點數用量，移除圖片附帶的中繼資料，再按功能將圖片及指示傳給 Google Cloud 或 Microsoft Azure OpenAI 生成圖片。指示可包括衣物資料、身形比例、姿勢、版面、日期及場景文字。請勿在場景描述中填寫私人資料。</p><p>試穿、模特兒、房間及補全單品由 Google Cloud 處理。Style 的 AI 圖片由 Microsoft Azure OpenAI 處理。使用原相直接套版時，不會將相片傳給這兩項服務。</p>
+<p>確認使用 AI 生成後，mosh 會把所選相片傳至使用 Supabase 的私有處理服務。服務會核對上載許可及點數用量，移除圖片附帶的中繼資料，再按功能及 App 版本將圖片及指示傳給 Google Cloud 或 Microsoft Azure OpenAI 生成圖片。指示可包括衣物資料、身形比例、姿勢、版面、日期及場景文字。請勿在場景描述中填寫私人資料。</p><p>試穿、模特兒、房間及補全單品由 Google Cloud 處理。Style 的 AI 圖片在第 32 版或以前由 Microsoft Azure OpenAI 處理，第 33 版起由 Google Cloud 處理。使用原相直接套版時，不會將相片傳給這兩項服務。</p>
 <h2>第 32 版的內容安全檢查</h2>
 <p>iPhone 會使用 Apple Vision 辨識圖片中的文字和判斷圖片類別。使用原相排版時，檢查及排版都在手機上完成。</p>
 <p>使用網上 AI 生成功能時，服務會在生成前把你選取的圖片和自訂場景文字（如有）傳給 Google Cloud（Vertex AI）作安全檢查，並在交付前把生成的圖片傳給 Vertex AI 檢查。這項安排亦適用於 Style，因此使用 Microsoft Azure OpenAI 生成 Style 圖片時，Google 和 Microsoft 都會處理圖片。我們沒有啟用後備供應商。若未能通過或完成檢查，服務可能停止生成或交付。</p>
@@ -164,7 +170,13 @@ h2{font-size:22px;margin-top:32px}li{margin:10px 0;color:var(--soft)}
 <p>即使已關閉相片上載，你仍可舉報。App 會傳送隨機產生的舉報編號、你選擇的類別和提出舉報的功能或畫面，並使用安裝識別碼及簽署驗證請求。舉報不會附上相片、場景文字或作品連結。</p>
 <p>為了跟進個案、避免重複收件和限制過量請求，我們會儲存上述舉報資料、收件時間、服務環境及經雜湊處理的安裝識別碼，並記錄處理結果和時間。如確認有人濫用服務，我們可能暫停相關安裝的圖片生成功能，並記錄原因及限制開始或解除的時間。</p>
 <p>圖片的 15 分鐘取回期限不適用於舉報及限制記錄。這些記錄會保留至人手刪除為止，目前沒有固定保留期限或自動刪除安排。移除 App 不會刪除這些記錄。如需申請查閱或刪除，請按下方方式聯絡我們。</p>
-<h2>供應商怎樣處理資料？</h2><p><a href="https://docs.cloud.google.com/gemini/platform/resources/zero-data-retention">Google Cloud</a> 說明，未經客戶許可或指示，不會以客戶資料訓練或微調模型。部分服務可能記錄指示以防濫用。<a href="https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/data-privacy">Microsoft Azure</a> 說明，未經許可或指示，不會使用輸入與輸出訓練生成式基礎模型。被標記的內容可能被保存並由獲授權人員覆核。Azure 採用全球部署，資料可能跨區處理。下述 15 分鐘只適用於從 mosh 取回圖片。供應商可能保留安全記錄更長時間，個別保存期限尚未核實。</p>
+<h2>第 33 版起</h2>
+<p><strong>AI 圖片。</strong>相片及場景描述由 Google Cloud 檢查。所有 AI 圖片，包括 Style，亦由 Google Cloud 生成及檢查。mosh 不再使用 Microsoft Azure。</p>
+<p><strong>匿名使用統計。</strong>mosh 會計算開啟 App、觀看示範、首次生成、儲存、分享、查看會員頁、購買及第二週回訪的次數。次數先存於你的裝置，再加入每日總數。傳送時會以安裝識別碼驗證請求，該識別碼不會與次數一併保存。總數不包含相片、衣物或個別使用時間。你可以隨時在「設定」關閉，裝置上未傳送的次數會一併刪除。在歐洲經濟區及英國，這項統計預設關閉。</p>
+<p><strong>舉報附圖。</strong>你可以選擇在舉報時附上該圖。附圖只用於處理該宗舉報，結案後或最遲 14 日內刪除。</p>
+<p><strong>刪除資料。</strong>如你的版本在「設定」提供「刪除我的資料」，你可以自行使用，毋須聯絡我們。伺服器會即時停止使用你的相片及生成圖，並於數分鐘內清除。舉報附圖、Apple 登入，以及訂單與這部手機的關聯亦會移除。我們會保留不含身分的購買紀錄，供 Apple 處理退款，並保留這部手機的隨機編號及免費點數，以防重複領取。</p>
+<p><strong>Apple 登入。</strong>如你的版本提供這項功能，登入屬自願，只用於讓加購點數跟隨你換機。我們不會索取姓名或電郵，只保存由 Apple 用戶編號計算出的單向雜湊值。</p>
+<h2>供應商怎樣處理資料？</h2><p><a href="https://docs.cloud.google.com/gemini/platform/resources/zero-data-retention">Google Cloud</a> 說明，未經客戶許可或指示，不會以客戶資料訓練或微調模型。部分服務可能記錄指示以防濫用。<a href="https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/data-privacy">Microsoft Azure</a>（只用於第 32 版或以前）說明，未經許可或指示，不會使用輸入與輸出訓練生成式基礎模型。被標記的內容可能被保存並由獲授權人員覆核。Azure 採用全球部署，資料可能跨區處理。下述 15 分鐘只適用於從 mosh 取回圖片。供應商可能保留安全記錄更長時間，個別保存期限尚未核實。</p>
 <p>暫存相片及成品由授權起最多可供讀取 15 分鐘。撤回授權後會停止新的讀取，已傳送的資料無法收回。系統每 5 分鐘檢查暫存資料庫，移除已過期或已撤回的相片，核實後保留不含影像的紀錄。清理可能延遲，核證範圍不包括備份或供應商系統。資料可能在你所在的國家或地區以外處理。</p>
 
 <h2>點數、裝置驗證及購買</h2>
@@ -223,7 +235,7 @@ h2{font-size:22px;margin-top:32px}li{margin:10px 0;color:var(--soft)}
 <a href="../support/index.html#zh">支援</a></section>
 <section id="ja" lang="ja">
 <h1 class="title">mosh プライバシーポリシー</h1>
-<p>2026年12月21日更新</p><p class="version">mosh 1.0（ビルド27〜32）が対象です。TestFlight では一部の機能が停止する場合があります。ビルド27・28ではリンクの取り込み時にショップから商品情報や画像を取得することがあります。ビルド29以降はブックマークのみです。元の写真へのレイアウト適用はビルド27で1クレジット、28以降で2クレジットです。</p>
+<p>2026年12月22日更新</p><p class="version">mosh 1.0（ビルド27以降）が対象です。ビルド33はまだ提供していません。変更点は「ビルド33以降」に記載しています。TestFlight では一部の機能が停止する場合があります。ビルド27・28ではリンクの取り込み時にショップから商品情報や画像を取得することがあります。ビルド29以降はブックマークのみです。元の写真へのレイアウト適用はビルド27で1クレジット、28以降で2クレジットです。</p>
 <p>Wong Yu Hin が提供する mosh は、服の管理とバーチャル試着のためのアプリです。アカウント登録や AI 画像生成のための写真のアップロードをしなくても、服を整理し、着たコーデを記録できます。</p>
 <h2>端末に保存する情報</h2>
 <p>ビルド30以降では、試着中の下書きをクローゼットごとに端末に保存します。下書きには選択した服とモデルの識別情報、重ね着の順序、ポーズ、背景の設定が含まれます。下書きを開くだけで写真が送信されたり、画像が再生成されたりすることはありません。</p>
@@ -241,7 +253,7 @@ h2{font-size:22px;margin-top:32px}li{margin:10px 0;color:var(--soft)}
 <p>mosh は16歳以上の方を対象としています。共有する権利があり、写っている人の許可を得た写真のみお使いください。子どもの写真はアップロードしないでください。</p>
 <p>新しい画像の生成には毎回確認が必要です。プレビューに顔が写ることがあります。共有に同意していない人が写っている場合はキャンセルしてください。共有機能で取り込む写真の原本やリンクは、取り込みまでアプリの共有フォルダに一時保存される場合があります。</p>
 <h2>画像を処理する事業者</h2>
-<p>AI による生成を確認すると、選択した画像が Supabase を利用する非公開の処理サービスに送信されます。サービスは送信の許可と必要なクレジットを確認し、画像のメタデータを削除します。画像を生成するため、機能に応じて Google Cloud または Microsoft Azure OpenAI に画像と指示を送ります。指示には衣類の情報、体型の比率、ポーズ、レイアウト、日付、シーンの説明などが含まれる場合があります。説明には個人情報を入力しないでください。</p><p>試着、モデル、試着室、アイテム復元には Google Cloud を使用します。Style の AI 画像生成には Microsoft Azure OpenAI を使用します。写真に直接レイアウトを加える場合、どちらにも写真を送信しません。</p>
+<p>AI による生成を確認すると、選択した画像が Supabase を利用する非公開の処理サービスに送信されます。サービスは送信の許可と必要なクレジットを確認し、画像のメタデータを削除します。画像を生成するため、機能とアプリのバージョンに応じて Google Cloud または Microsoft Azure OpenAI に画像と指示を送ります。指示には衣類の情報、体型の比率、ポーズ、レイアウト、日付、シーンの説明などが含まれる場合があります。説明には個人情報を入力しないでください。</p><p>試着、モデル、試着室、アイテム復元には Google Cloud を使用します。Style の AI 画像生成には、ビルド32までは Microsoft Azure OpenAI、ビルド33以降は Google Cloud を使用します。写真に直接レイアウトを加える場合、どちらにも写真を送信しません。</p>
 <h2>ビルド32の安全性チェック</h2>
 <p>iPhone では Apple Vision を使って画像内の文字を読み取り、画像を分類します。元の写真に直接レイアウトを適用する場合、チェックもレイアウト処理も端末内で行います。</p>
 <p>オンラインで AI 画像を生成する場合、生成前に選択した画像と入力したシーンの説明（ある場合）を Google Cloud（Vertex AI）に送り、安全性を確認します。生成後も、画像をお渡しする前に Vertex AI に送って確認します。Style も対象となるため、Microsoft Azure OpenAI が Style の画像を生成する場合、Google と Microsoft の両方が画像を処理します。代替のサービス提供者は利用していません。チェックを通過できない場合や確認が完了しない場合は、画像の生成や提供を停止することがあります。</p>
@@ -249,7 +261,13 @@ h2{font-size:22px;margin-top:32px}li{margin:10px 0;color:var(--soft)}
 <p>写真のアップロードをオフにしていても報告できます。アプリはランダムに作成した報告番号、選択した分類、報告した機能または画面の情報を送信します。インストール識別子と署名でリクエストを検証します。写真、シーンの説明、作品へのリンクは報告に含まれません。</p>
 <p>調査や重複・過剰な送信の防止のため、報告内容、受付日時、サービス環境、ハッシュ化したインストール識別子を保存し、対応結果と日時を記録します。不正利用が確認された場合、該当するインストールでの新しい画像生成を停止し、理由と制限の開始・解除日時を記録することがあります。</p>
 <p>画像を取得できる15分間の期限は、報告や利用制限の記録には適用されません。これらの記録は手動で削除するまで保持され、保存期間や自動削除の予定は決まっていません。アプリを削除しても記録は残ります。開示や削除をご希望の場合は下記までご連絡ください。</p>
-<h2>サービス提供者はデータをどのように扱いますか？</h2><p><a href="https://docs.cloud.google.com/gemini/platform/resources/zero-data-retention">Google Cloud</a> は、許可や指示なしに顧客データをモデルの学習や調整に利用しないと説明しています。不正利用の監視のために指示内容を記録する場合があります。<a href="https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/data-privacy">Microsoft Azure</a> は、許可や指示なしに入出力を生成 AI の基盤モデルの学習に利用しないと説明しています。検出された内容を保存し、権限のある担当者が確認する場合があります。Azure はグローバル展開を利用するため、別の地域で処理される場合があります。下記の 15 分間は mosh からの画像取得にのみ適用されます。提供者が安全対策の記録をより長く保持する場合があり、個別の保存期間は未確認です。</p>
+<h2>ビルド33以降</h2>
+<p><strong>AI画像。</strong>写真とシーンの説明の確認、Style を含むすべての AI 画像の生成、生成結果の確認は、Google Cloud が行います。Microsoft Azure は使用しなくなります。</p>
+<p><strong>匿名の利用統計。</strong>mosh は、起動、サンプルの閲覧、初回の生成、保存、共有、会員ページの表示、購入、2週目の再訪の回数を数えます。回数は端末に保存された後、1日ごとの合計に加算されます。送信時の確認にインストール識別子を使いますが、回数と一緒には保存しません。合計には写真、服、個別の利用時刻は含まれません。「設定」でいつでもオフにでき、未送信の回数も端末から削除されます。欧州経済領域と英国では、初期設定でオフになっています。</p>
+<p><strong>報告時の画像。</strong>報告する画像を添付するかどうかは選べます。画像はその報告の対応にのみ使用し、対応完了時、または遅くとも14日以内に削除します。</p>
+<p><strong>データの削除。</strong>お使いのバージョンの「設定」に「データを削除」がある場合、お問い合わせなしでご利用いただけます。サーバー上の写真と生成画像の使用を直ちに停止し、数分以内に消去します。報告時の画像、Apple でのサインイン、注文とこの iPhone との関連付けも削除します。Apple の返金対応のため、個人を特定しない購入記録は保持します。また、無料クレジットの重複受け取りを防ぐため、この iPhone のランダムな番号と無料クレジットの記録も保持します。</p>
+<p><strong>Apple でサインイン。</strong>提供しているバージョンでは、任意でご利用いただけます。追加購入したクレジットを新しい iPhone へ引き継ぐためだけに使います。氏名やメールアドレスは求めません。保存するのは、Apple のユーザー番号から作成した一方向ハッシュのみです。</p>
+<h2>サービス提供者はデータをどのように扱いますか？</h2><p><a href="https://docs.cloud.google.com/gemini/platform/resources/zero-data-retention">Google Cloud</a> は、許可や指示なしに顧客データをモデルの学習や調整に利用しないと説明しています。不正利用の監視のために指示内容を記録する場合があります。<a href="https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/data-privacy">Microsoft Azure</a>（ビルド32までで使用）は、許可や指示なしに入出力を生成 AI の基盤モデルの学習に利用しないと説明しています。検出された内容を保存し、権限のある担当者が確認する場合があります。Azure はグローバル展開を利用するため、別の地域で処理される場合があります。下記の 15 分間は mosh からの画像取得にのみ適用されます。提供者が安全対策の記録をより長く保持する場合があり、個別の保存期間は未確認です。</p>
 <p>一時保存された写真と生成結果は許可から最長 15 分間取得できます。許可を取り消すと新たな取得は停止しますが、送信済みのデータは回収できません。5 分ごとに一時データベースを確認し、期限の切れた写真や許可が取り消された写真を削除します。削除を確認した後、画像を含まない記録を残します。処理が遅れる場合があります。バックアップや事業者のシステムは確認の対象外です。データはお住まいの国や地域以外で処理される場合があります。</p>
 <h2>クレジット、端末確認と購入</h2>
 <p>アップロードをオフにしても残高や購入の確認のために中継サービスと通信します。キーチェーンに保存されるランダムな端末識別子は再インストール後も残る場合があります。結果の再取得、課金、不正利用防止とアクセス管理のため、生成日時、状態、利用量、残高と処理番号を記録します。対応端末では Apple の App Attest による検証のため、公開鍵やカウンターを保存します。</p>
